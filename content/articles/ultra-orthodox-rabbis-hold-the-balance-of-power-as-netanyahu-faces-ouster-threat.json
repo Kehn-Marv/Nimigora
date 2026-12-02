@@ -1,0 +1,54 @@
+{
+  "slug": "ultra-orthodox-rabbis-hold-the-balance-of-power-as-netanyahu-faces-ouster-threat",
+  "headline": "Ultra-Orthodox Rabbis Hold the Balance of Power as Netanyahu Faces Ouster Threat",
+  "deck": "Two elderly Israeli religious leaders may ultimately decide the political fate of Prime Minister Benjamin Netanyahu as coalition negotiations reach a critical juncture.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Two elderly Israeli rabbis may ultimately decide whether Israeli Prime Minister Benjamin Netanyahu is ousted from power. This dramatic turn highlights the fragile nature of Israeli governing coalitions and directly threatens the tenure of the prime minister. Religious authorities continue to hold immense sway over government formation in the country.",
+    "Israel is currently facing a critical political juncture as coalition deadlines approach rapidly. Political figures are forced to navigate complex alliances with ultra-Orthodox factions whose spiritual leaders control the necessary parliamentary backing. The influence of these religious authorities over political outcomes has rarely been so pronounced.",
+    "Meanwhile, Eisenkot is racing to stitch a coalition together as the fast-approaching deadline nears. Time is running out for political negotiators to secure the agreements needed to form a viable government. The success of this frantic effort hinges entirely on winning over reluctant factions.",
+    "As part of this high-stakes scramble, Eisenkot is actively courting ultra-Orthodox parties prior to any official government announcement. These targeted meetings aim to bridge deep political divides and secure the critical blocks of seats required for a majority. Every conversation brings negotiators closer to either a breakthrough or total collapse.",
+    "The broader political landscape remains fraught with tension as these behind-the-scenes negotiations intensify. Observers point out that the ultimate authority rests not solely with elected politicians, but with the spiritual elders advising the ultra-Orthodox parties. Their final verdict will shape the immediate future of Israeli leadership.",
+    "The influence of religious authorities over political alliances demonstrates the unique structure of governance in the region. Coalition stability frequently depends on the approval of leaders who hold no official government office yet command absolute loyalty from their followers. This dynamic turns routine government formation into a delicate balancing act.",
+    "These reports come as international and domestic outlets closely monitor the rapidly shifting political maneuvers in Jerusalem. The convergence of strict deadlines and religious influence creates an unpredictable environment for all parties involved. Analysts suggest that the outcome will redefine political loyalties for years to come.",
+    "The upcoming days will test the resilience of negotiators and the resolve of the ultra-Orthodox leadership. As the deadline ticks down, the political establishment waits to see if the two influential rabbis will grant their blessing to a new coalition. Their decision will determine the longevity of the current administration."
+  ],
+  "publishedAt": "2026-12-02T23:53:30.474Z",
+  "readTime": 3,
+  "sources": [
+    "Google News — World",
+    "Google News",
+    "The New York Times",
+    "The Washington Post",
+    "The Times of India"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSl9GazM0V1BXbWhDQm1TVVBwLTBzam9qRUJZY21mc2hvWHhCVnJhbVpCMVBVU3Jyc2xfTGZUMVQ1R2tyQlcxSjRXNXphNGtvbHU5aDNSMHQ4SVUzQzhqWHJ2QVhrbWJnTkk1aGVTWGFqcUhvQ25kQ3Q5eXl4WXJHUWNKWHpWdDBUbllQZG9KSmtxMFFPaUNFNUNYd1pONEZtZEE3VF93?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:52:28.819Z",
+      "detail": "Aggregated global news reports, major international newspaper coverage, and political dispatches from Google News, The New York Times, The Washington Post, and The Times of India"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:53:13.715Z",
+      "detail": "Compiled coalition deadline details, negotiation strategies involving Eisenkot, and the political influence of ultra-Orthodox rabbis from 5 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:53:30.474Z",
+      "detail": "Wove real-time political reporting with institutional context to examine the fragile nature of Israeli coalition negotiations"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Core premise verified against ground truth fact sheet, ensuring strict alignment with established event parameters while flagging excessive narrative padding. (Bias: 2/10, Accuracy: 8/10)",
+      "timestamp": "2026-12-02T23:54:15.184Z"
+    }
+  ]
+}

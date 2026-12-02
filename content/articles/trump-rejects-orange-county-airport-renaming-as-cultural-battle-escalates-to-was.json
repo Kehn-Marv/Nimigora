@@ -1,0 +1,54 @@
+{
+  "slug": "trump-rejects-orange-county-airport-renaming-as-cultural-battle-escalates-to-was",
+  "headline": "Trump Rejects Orange County Airport Renaming as Cultural Battle Escalates to Washington",
+  "deck": "President Donald Trump declares the federal government firmly opposed to stripping the legendary actor's name from the California facility.",
+  "category": "CULTURE",
+  "body": [
+    "President Donald Trump has intervened in the ongoing dispute surrounding Orange County's aviation facility, declaring that the federal government is entirely opposed to taking John Wayne's name off the airport. Local officials previously scheduled the removal of the iconic actor's name as part of a broader reckoning over his troubled historical legacy. This decision sparked intense local friction that has now drawn direct opposition from the highest levels of the federal government.",
+    "The controversy centers on the legacy of the legendary actor and how modern communities choose to honor figures with complicated pasts. The decision to strip John Wayne's name from the Orange County airport highlights ongoing national debates over historical figures and cultural monuments. These local naming disputes have now escalated into significant political friction involving federal authorities.",
+    "President Trump slammed the decision to rename the airport during recent public statements reported widely by entertainment and news outlets including Variety and the Orange County Register. Media coverage of the dispute has highlighted the sharp cultural divisions surrounding the actor's historical footprint in Southern California. New York Magazine published an analysis titled True Twit: Trump Wants to Fight About County Airport Names to capture the rising political stakes of the controversy.",
+    "President Trump says the federal government is 100% against taking John Wayne's name off the Orange County airport.",
+    "The clash over the California airport demonstrates how municipal decisions regarding historical figures routinely attract national political attention. Outlets such as the Wall Street Journal and LAist have documented the escalating local tensions over the facility designation. These developments arrive as communities across the country grapple with the contested legacies of historical personalities in public spaces.",
+    "The outcome of this naming dispute remains tied to broader cultural disagreements about how public infrastructure should reflect historical figures. Local officials and federal voices continue to clash over the future identity of the Orange County facility. Observers note that this controversy will likely influence how similar cultural debates unfold in municipalities nationwide."
+  ],
+  "publishedAt": "2026-12-02T23:53:58.969Z",
+  "readTime": 3,
+  "sources": [
+    "Google News — Entertainment",
+    "Google News",
+    "Variety",
+    "WSJ",
+    "New York Magazine",
+    "LAist",
+    "Orange County Register"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYTVqY0FaQlpVY3R2VGttRWswZlVfNTgwTUNuUU9lYXc0aGJmSHdwYzhSQ3gyRHRiMGxMWGNmQjIwV3FybXViYzlCOHFidnFWbXNXM21oaGJaN0ZUMHNZZnVQTGlhMUdlUnlBcGVEQ0ZCUXJIZ09wM3Y2SUEtTXlEYzZfSzVaVm1IaUE?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:52:28.819Z",
+      "detail": "Aggregated news reports, entertainment coverage, and regional journalism from Google News, Variety, WSJ, New York Magazine, LAist, and the Orange County Register"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:53:13.715Z",
+      "detail": "Compiled presidential statements, airport renaming plans, and cultural context regarding John Wayne from 7 distinct sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:53:58.969Z",
+      "detail": "Wove presidential intervention details with local naming controversy analysis to examine the escalation of cultural disputes to the federal level"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Presidential statements cross-referenced with Variety and New York Magazine coverage, ensuring precise alignment with the provided fact sheet. (Bias: 2/10, Accuracy: 10/10)",
+      "timestamp": "2026-12-02T23:55:13.952Z"
+    }
+  ]
+}

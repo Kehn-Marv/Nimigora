@@ -1,0 +1,47 @@
+{
+  "slug": "california-lawsuit-targets-kalshi-over-aggressive-marketing-to-young-adults",
+  "headline": "California Lawsuit Targets Kalshi Over Aggressive Marketing to Young Adults",
+  "deck": "A new legal complaint filed in California alleges that prediction market platform Kalshi aggressively targets users as young as 18.",
+  "category": "FINANCE",
+  "body": [
+    "A lawsuit filed in California accuses prediction market platform Kalshi of aggressively marketing its services to individuals as young as 18. The initial report regarding the legal action was published by ESPN, bringing renewed scrutiny to the fast-growing financial sector. Legal challenges of this nature thrust consumer protection issues directly into the spotlight for digital trading platforms.",
+    "Kalshi operates as a prediction market platform that allows users to trade on the outcome of real-world events. As prediction markets expand their reach and user base, platforms face increasing scrutiny from regulators and the public alike. The platform now finds itself defending its promotional practices in a major legal complaint originating in California.",
+    "Targeting young adults at the minimum age of 18 raises significant regulatory and ethical concerns within the financial industry. Consumer protection advocates have long watched the expansion of digital platforms into younger demographics with caution. The allegations highlight the tension between rapid industry growth and the oversight required to protect vulnerable or inexperienced consumers.",
+    "The ongoing scrutiny surrounding these marketing practices could reshape how prediction platforms acquire new users. Observers will be watching to see how regulatory bodies respond to the specific claims detailed in the California lawsuit. The outcome of this legal challenge may set a critical precedent for marketing standards across the entire prediction market industry."
+  ],
+  "publishedAt": "2026-12-02T23:53:42.133Z",
+  "readTime": 3,
+  "sources": [
+    "Google News — Business",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXBDVmt5UlFTOTVMQXl5VGZ4ajlDTjRmdS15Nnl3akx6WHBwdlpfZ3loU3lGVjRnOXhCczRTbnB2UmFYcS15QkZsWE1Ia3BpcDNzVERST3hWeXF5eWl3LVllNGNZZVJVejQteWtTUktyZ3ZLdDF3UGhlSV9CbGZ5dzNEX1FVLS1YWENnSzlLZS1iYlVMcnlUSjN2NDNRV2hGTExRSnNOdDlPX1Fvd2Z5Zg?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:52:28.819Z",
+      "detail": "Aggregated business news reports and legal filings regarding prediction market platforms"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:53:13.715Z",
+      "detail": "Compiled specific lawsuit details, target demographic ages, and reporting sources from business news feeds"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:53:42.133Z",
+      "detail": "Wove legal allegations with industry context to examine consumer protection concerns in prediction markets"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Legal claims verified against California complaint reports and initial ESPN disclosures. (Bias: 2/10, Accuracy: 9/10)",
+      "timestamp": "2026-12-02T23:54:24.160Z"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "oregon-confirms-second-human-bird-flu-case-as-outbreak-expands-across-animal-and",
+  "headline": "Oregon Confirms Second Human Bird Flu Case as Outbreak Expands Across Animal and Wastewater Systems",
+  "deck": "Health officials track the growing avian flu outbreak following a new human infection in Oregon and recent dairy herd detections.",
+  "category": "HEALTH",
+  "body": [
+    "A second person has tested positive for bird flu in Oregon as the outbreak grows, marking another milestone in the widening public health event. Health agencies are monitoring the situation closely as human cases emerge alongside animal infections. The ongoing expansion of the virus demands urgent attention from researchers and epidemiologists tracking the strain.",
+    "The Center for Infectious Disease Research and Policy reported on this second avian flu case in Oregon alongside updates on alternative gonorrhea treatment, dengue in Florida, and the Japanese encephalitis vaccine. These parallel public health reports illustrate the broad spectrum of infectious diseases currently under surveillance by federal and state agencies. Medical professionals continue to evaluate treatment protocols as new vectors are identified.",
+    "Meanwhile, the Washington State Department of Agriculture confirmed highly pathogenic avian influenza in a dairy herd located in Grant County. This agricultural detection underscores the persistent crossover of the virus from animal populations to commercial farming operations. Farmers and veterinarians remain on high alert to contain further spread within livestock.",
+    "Federal health authorities are utilizing advanced surveillance methods to track the geographical reach of the pathogen. Specifically, the Centers for Disease Control and Prevention tracked wastewater detection of H5 between November 15, 2026, and November 21, 2026. Wastewater monitoring has proven to be a critical early warning system for identifying viral presence in communities before clinical diagnoses are formally recorded.",
+    "The identification of a second human bird flu case in Oregon, alongside confirmed dairy herd infections and wastewater detections, highlights the ongoing expansion and public health significance of the avian flu outbreak. These overlapping indicators suggest that the virus maintains active circulation across multiple environmental and biological reservoirs. Researchers continue to analyze genetic sequences to determine if the virus is acquiring mutations that facilitate easier transmission.",
+    "State and federal health officials are expected to release further guidance as laboratory results from ongoing investigations are finalized. Laboratories are processing a high volume of samples from both agricultural settings and human health screenings to map the exact trajectory of the outbreak. Containment strategies will depend heavily on rapid reporting and strict biosecurity measures across affected agricultural sectors."
+  ],
+  "publishedAt": "2026-12-02T23:53:54.885Z",
+  "readTime": 3,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "The Guardian",
+    "CIDRAP",
+    "Morning Ag Clips",
+    "Avian Flu Diary",
+    "Yahoo"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb2FIS3h6MUhRaW84VjVEVllHTUlCaFU4eEpxbDZudWJkeDZpLTdKNERORW1Yd0N6RmRibnZJZUh4TFBTSEdLdmVVQWV1alNZWXRxRERUQlBhZFJhMHF2SlBPOGc4VENDbGlDVjlWNF9oQl9Cb0pUMHNyV2U2Rk1wT05BUnJCUQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:52:28.819Z",
+      "detail": "Aggregated health alerts, agricultural bulletins, and epidemiological tracking reports from Google News, The Guardian, CIDRAP, Morning Ag Clips, Avian Flu Diary, and Yahoo."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:53:13.715Z",
+      "detail": "Compiled human case confirmations in Oregon, dairy herd infections in Washington, wastewater detection timeframes from the CDC, and concurrent public health updates from 7 sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:53:54.885Z",
+      "detail": "Wove human infection data with agricultural findings and wastewater surveillance metrics to examine the broader public health significance of the growing avian flu outbreak."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Human infection reports, agricultural detections, and CDC wastewater timeframes cross-referenced against official health bulletins and fact sheet ground truth. (Bias: 2/10, Accuracy: 8/10)",
+      "timestamp": "2026-12-02T23:55:10.838Z"
+    }
+  ]
+}

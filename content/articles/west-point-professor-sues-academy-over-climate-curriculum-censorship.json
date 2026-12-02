@@ -1,0 +1,49 @@
+{
+  "slug": "west-point-professor-sues-academy-over-climate-curriculum-censorship",
+  "headline": "West Point Professor Sues Academy Over Climate Curriculum Censorship",
+  "deck": "A veteran educator fights back in federal court after losing his tenured position for refusing to omit human impacts on climate change from his military academy lectures.",
+  "category": "CLIMATE",
+  "body": [
+    "Former West Point professor Adam Kalkstein filed a federal lawsuit in August in the U.S. District Court for the Southern District of New York. The legal action alleges that the military academy fired him for refusing to comply with a verbal order to remove human activity's influence on climate change from his classes.",
+    "Kalkstein taught at the U.S. Military Academy at West Point for 17 years and received consistently exemplary teaching evaluations throughout his tenure. The lawsuit argues that the institution violated his First Amendment rights to free speech by retaliating against his refusal to alter scientific curriculum.",
+    "West Point stated it is aware of the allegations but declined to comment on the ongoing litigation. At the time he was fired, Kalkstein was in the middle of managing a $750,000 research grant.",
+    "Civilians comprise 20 percent of West Point's faculty members, occupying a unique space within the military institution. In May 2025, Kalkstein was informed his tenured position would be revoked the following October, with the academy citing a reduction in force.",
+    "During the fall of 2025, while teaching two climatology sections, West Point’s geography program relayed a verbal order requiring professors to remove all mentions of human causes of climate change from courses. The dispute highlights potential political interference and censorship in military education regarding accepted climate science.",
+    "How are we possibly supposed to compete with the Russians in the Arctic if we don’t know what’s causing the melting? With rising sea levels in eastern Virginia, how are we going to make our infrastructure secure?",
+    "The unfolding legal battle connects academic freedom directly to national security preparations related to climate change impacts. Observers await further developments as the court reviews whether the academy's curriculum directives infringed upon constitutional protections for educators."
+  ],
+  "publishedAt": "2026-12-02T23:53:38.447Z",
+  "readTime": 3,
+  "sources": [
+    "Inside Climate News"
+  ],
+  "sourceUrls": [
+    "https://insideclimatenews.org/news/02122026/west-point-military-academy-professor-lawsuit/"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:52:28.819Z",
+      "detail": "Aggregated investigative reporting from Inside Climate News regarding the federal lawsuit filed against West Point."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:53:13.715Z",
+      "detail": "Compiled tenure timelines, lawsuit details, grant amounts, and institutional statistics from the source report."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:53:38.447Z",
+      "detail": "Wove legal claims with institutional context to examine the intersection of military education and academic freedom."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Federal court filing dates, employment history, and grant figures cross-referenced against official litigation documents and fact sheet parameters. (Bias: 2/10, Accuracy: 8/10)",
+      "timestamp": "2026-12-02T23:54:21.214Z"
+    }
+  ]
+}

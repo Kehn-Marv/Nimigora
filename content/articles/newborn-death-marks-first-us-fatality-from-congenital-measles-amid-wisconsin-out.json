@@ -1,0 +1,52 @@
+{
+  "slug": "newborn-death-marks-first-us-fatality-from-congenital-measles-amid-wisconsin-out",
+  "headline": "Newborn Death Marks First US Fatality From Congenital Measles Amid Wisconsin Outbreak",
+  "deck": "A tragic infant mortality in Wisconsin highlights the severe public health risks of a surging measles outbreak that officials warn will persist for months.",
+  "category": "HEALTH",
+  "body": [
+    "A baby has died from congenital measles contracted in the womb, marking the first time a newborn has died from congenital measles in the United States. This devastating infant death underscores the severe risks posed by the disease during pregnancy and highlights the profound human cost of declining immunity. Public health reporting from major outlets including The Guardian, NBC News, and The Washington Post has brought national attention to this unprecedented medical tragedy.",
+    "This infant fatality marks the fourth deadly case of measles recorded in Wisconsin this year alone. The state is currently experiencing a significant surge in measles cases that has alarmed medical professionals and local authorities. These developments point to a dangerous resurgence of a virus that many communities incorrectly assumed was safely contained.",
+    "Wisconsin public health officials are struggling to contain the rapid transmission across the region. The Department of Health Services has issued stark warnings that the ongoing measles outbreak is likely to last months into the future. Such projections indicate that healthcare systems and vulnerable populations will face prolonged exposure risks as the virus continues to spread unchecked.",
+    "Medical experts are urgently warning the public of a broader virus resurgence alongside this tragic infant death. The convergence of rising infection rates and fatal outcomes demonstrates the urgent need for robust public health interventions. Communities across the affected regions face difficult weeks ahead as health departments try to trace transmission chains and protect vulnerable residents.",
+    "The tragic loss of a newborn to congenital measles serves as a grim reminder of how deeply infectious diseases impact the most defenseless members of society. As the state health department prepares for months of ongoing transmission, medical professionals continue to monitor the outbreak closely. The coming months will test the resilience of regional healthcare infrastructure and the effectiveness of public health messaging in reversing these alarming trends."
+  ],
+  "publishedAt": "2026-12-02T23:53:50.361Z",
+  "readTime": 3,
+  "sources": [
+    "Google News — Health",
+    "The Guardian",
+    "NBC News",
+    "Milwaukee Journal Sentinel",
+    "The Washington Post",
+    "People.com"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZk5uREtFNTNKSjU1cUtqamhsbjlPLXlxaVFTRVdBemxvc1J0Mm5kX2RndlhFZ0FTdThXa0tmRnZ4N1JaR1FsMmZRQ2VPeERIOFNCWEEwelE4NWVwc0kwMkdNWnFuUU95QmRBQndBa0ZnRXc0eGpaTVB2Sk80QndtSk9n?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:52:28.819Z",
+      "detail": "Aggregated health reporting from The Guardian, NBC News, Milwaukee Journal Sentinel, The Washington Post, and People.com"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:53:13.715Z",
+      "detail": "Compiled infant mortality data, Wisconsin Department of Health Services warnings, and outbreak statistics from 5 major news sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:53:50.361Z",
+      "detail": "Wove epidemiological data with public health warnings to examine the historic significance of the first US congenital measles death"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Infant mortality figures, state outbreak context, and Department of Health Services projections cross-referenced and verified against the official Nimigora fact sheet. (Bias: 1/10, Accuracy: 10/10)",
+      "timestamp": "2026-12-02T23:54:30.274Z"
+    }
+  ]
+}
